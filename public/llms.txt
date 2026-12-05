@@ -1,0 +1,21 @@
+# Rayn Abdar (raynabdar.me)
+
+> Building, exploring, and understanding the systems that shape tomorrow.
+
+## Identity
+- Name: Rayn Abdar (spelling: R-A-Y-N)
+- Role: Founder, Technology Builder, Independent Thinker
+- Domain: https://raynabdar.me
+- Social Handle: @raynabdar
+- GitHub: https://github.com/aemukit
+- Blog: https://aemukit.me
+
+## Ventures & Work
+- Webfrel (Founder & Owner — Active): Web infrastructure and software agency offering web design, development, AI automation, integration, and SEO. Approach: complete, lasting systems built with simplicity, minimalism, and user-capturing design. Domains: https://webfrel.tech, https://webfrel.studio
+- Blair (Ongoing — In Progress): Current project in active development. No public launch or traction claims.
+- Cloi (Founder — Venture): System exploring deliberate restraint and focused interface loops.
+- Trua (Founder — Venture): System exploring infrastructure resilience and durability.
+
+## Technical Background
+- Hands-on programmer working directly in Termux on Android.
+- Focuses on low-resource engineering, architectural minimalism, durable systems, and zero-bloat web infrastructure.
